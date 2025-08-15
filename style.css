@@ -1,0 +1,111 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  font-family: Roboto;
+  line-height: 1.6;
+  color:brown;
+  background-color: white;
+}
+.agri {
+  background: url('background.jpeg');
+   background-repeat:no-repeat;
+    background-size:cover;
+  color: white;
+  padding: 100px 20px;
+  text-align: center;
+  position: relative;
+}
+.navbar {
+   display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 20px;
+  position: absolute;
+  top: 0;
+  width: 100%;
+  background: rgba(0, 0, 0, 0.4);
+}
+.navbar h1{
+  color:pink;
+}
+.agri-content h2 {
+  font-size: 2.5rem;
+  margin-bottom: 10px;
+  color:blue;
+}
+.agri-content p {
+  font-size: 1.2rem;
+  margin-bottom: 20px;
+  color:blue;
+}
+.btn {
+  background-color:green;
+  color: white;
+  padding: 12px 24px;
+  text-decoration: none;
+  border-radius: 8px;
+  font-weight: bold;
+  transition: background 0.3s ease;
+}
+.btn:hover {
+  background-color: pink;
+}
+.features {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-around;
+  padding: 20px 20px;
+  background-color: white;
+  text-align:center;
+}
+.feature {
+  flex: 1;
+  margin: 20px;
+  max-width: 300px;
+  text-align: center;
+  color:black;
+}
+.feature img {
+  width: 300px;
+  margin-bottom: 20px;
+}
+.benefits {
+  display: flex;
+  justify-content: space-around;
+  padding: 60px 20px;
+  background-color:grey;
+}
+.benefits h1{
+  text-align:center;
+}
+.benefit {
+  flex: 1;
+  margin: 20px;
+  max-width: 400px;
+  background-color: lightgreen;
+  padding: 20px;
+  border-radius: 12px;
+  text-align: center;
+}
+.map {
+  text-align: center;
+  padding: 60px 20px;
+  background-color: lightpink;
+}
+.map img {
+  width: 80%;
+  max-width: 600px;
+  margin-top: 20px;
+}
+footer {
+  text-align: center;
+  padding: 20px;
+  background-color:  limeGreen;
+  color: white;
+}
+
+
